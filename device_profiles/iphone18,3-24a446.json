@@ -1,0 +1,84 @@
+{
+  "addresses": {
+    "bulk_read_ack_control_base": "0xfffffe000b714150",
+    "bulk_read_ack_data_base": "0xfffffe000b8151d0",
+    "bulk_read_control_base": "0xfffffe000b714218",
+    "bulk_read_data_base": "0xfffffe000b8152cc",
+    "host_vm_info64_control_base": "0xfffffe000b714128",
+    "host_vm_info64_data_base": "0xfffffe000b815030",
+    "host_vm_info64_size": "0x1a0",
+    "image_size": "0x49b8000",
+    "scratch_base": "0xfffffe000b70d000",
+    "scratch_size": "0x3000",
+    "static_kernel_base": "0xfffffe000700c000",
+    "text_exec_base": "0xfffffe000ab44000",
+    "text_exec_probe_size": "0x100000",
+    "trace_ring_base": "0xfffffe000b980ee0",
+    "trace_ring_counter": "0xfffffe000b998ee0"
+  },
+  "ane_interface": "com.apple.driver.AppleH16ANEInterface",
+  "build": "24A446",
+  "evidence": {
+    "ane_planar_assignment_store": "0xfffffe0008c5cf08",
+    "ane_planar_consumer": "0xfffffe0008c45a50",
+    "ane_planar_consumer_callsite": "0xfffffe0008c47300",
+    "ane_planar_consumer_stack_frame_size": "0x250",
+    "ane_planar_helper": "0xfffffe0008c5cdc0",
+    "ane_planar_immediate_caller": "0xfffffe0008c5b93c",
+    "ane_planar_immediate_stack_frame_size": "0x2b0",
+    "ane_type": "0x300",
+    "graphics_data_base": "0xfffffe000b97c4b8",
+    "graphics_data_size": "0x1ca48",
+    "host_stats_signature": "0xfffffe000abc1ef4",
+    "host_stats_variant": "umull",
+    "hwx_cpu_subtype": 10,
+    "read_context_planes": [
+      251,
+      252
+    ],
+    "read_context_register": "x19",
+    "read_envelope_link_offset": "0x2718",
+    "read_post_object_link_offset": "0x2710",
+    "read_post_object_loads": [
+      "0xfffffe0008c2ee50",
+      "0xfffffe0008c2ee54"
+    ],
+    "read_result_register": "x26",
+    "read_sink_planes": [
+      237,
+      238
+    ],
+    "scratch_derivation": "final page-aligned 0x3000 bytes of the __KLDDATA zero-fill tail; __KLDDATA content ends at 0xfffffe000b70c559 and the segment ends at 0xfffffe000b710000 (__DATA start). Kernel __DATA linker padding is only 0x2c50 bytes, and the prelink tail before __LINKINFO is occupied by kext __DATA segments.",
+    "trace_counter_offset": "0x1ca28",
+    "trace_ring_offset": "0x4a28",
+    "write_max_saved_register": "x24",
+    "write_max_saved_register_offset": "0x270",
+    "write_sink_planes": [
+      93,
+      94
+    ],
+    "zero_redirect_planes": [
+      103,
+      104
+    ],
+    "zero_sink_planes": [
+      105,
+      106
+    ],
+    "zero_template": "zero_h18_10_template",
+    "zero_template_derivation": "zero_h18_template.hwx with the HWX cpu subtype word at offset 8 retargeted from h18g (11) to h18 (10); graph bytes unchanged",
+    "zero_template_sha256": "e0c9b394a0b0153e317e539d0d823e4af85eb539035c92b5423e1718fca63e9c"
+  },
+  "kernel_sha256": "349c4692a6a85df0d396681f28d2d48dc04b95c6d60df0f94d84501e3d0c57e3",
+  "machine": "iPhone18,3",
+  "notes": [
+    "Kernelcache extracted from the iPhone18,3 27.0.1 24A446 restore IPSW member kernelcache.release.v57; decoded fileset 78,135,296 bytes, sha256 349c4692a6a85df0d396681f28d2d48dc04b95c6d60df0f94d84501e3d0c57e3.",
+    "Bulk table slots were checked against the 24A446 kernelcache fixups: entry 1 (HOST_VM_INFO64) points at 0xfffffe000b815030, entry 2 at +0x1a0, and entry 7 at +0x29c.",
+    "Plane geometry was derived from this build's own AppleH16ANEInterface consumer chain (helper 0xfffffe0008c5cdc0, caller 0xfffffe0008c5b93c frame 0x2b0, consumer 0xfffffe0008c45a50 frame 0x250). No hardware run has validated this profile yet.",
+    "The device tree ane-type is 0x300. initializeANESoCConfig maps 0x300 to h18 (subtype 10); 0x310 maps to h18g (subtype 11) and 0x400 to h19 (subtype 11). zero_h18_template.hwx carries subtype 11 and would be rejected by templateNamed, so the new zero_h18_10_template.hwx only changes the header subtype word to 10."
+  ],
+  "runtime_validated": false,
+  "schema": 1,
+  "status": "offline-derived",
+  "templates_validated": false
+}
